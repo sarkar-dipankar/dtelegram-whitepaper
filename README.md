@@ -147,7 +147,7 @@ The final PDF will be generated as `main.pdf`.
 
 ## Authors
 
-- **Dipankar Sarkar** - [dipankar.name](https://www.dipankar.name) | dipankar@cryptuon.com
+- **Dipankar Sarkar** - [dipankar.name](https://www.dipankar.name)
 - **Vadim Filimonov** - [LinkedIn](https://www.linkedin.com/in/vadim-filimonov-56542823a/) | vadim@dTelecom.org
 - **Petr Malyukov** - [LinkedIn](https://www.linkedin.com/in/petrmalyukov/) | petr@dTelecom.org
 
