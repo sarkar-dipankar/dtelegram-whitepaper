@@ -86,4 +86,4 @@ This documentation is maintained by the dTelecom core team. For questions or sug
 
 **Last Updated**: Project initiation
 **Status**: Active Development
-**License**: Copyright © dTelecom
+**License**: [CC BY 4.0](../LICENSE), Copyright © dTelecom

@@ -1,6 +1,6 @@
 # dTelecom Whitepaper
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-blue)](LICENSE)
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
 
 ## Empowering Connections: dTelecom's Revolutionary DePIN for Next-Generation Real-Time Communication
@@ -203,9 +203,17 @@ For major changes, please open an issue first to discuss your ideas.
 
 ---
 
+## Releasing
+
+1. Update `CHANGELOG.md`: move the `[Unreleased]` entries under a new `## [X.Y.Z] - YYYY-MM-DD` heading.
+2. Tag the release commit `vX.Y.Z` and push the tag (`git tag vX.Y.Z && git push origin vX.Y.Z`).
+3. The Release workflow publishes a GitHub Release with that changelog section as its notes. It fails if the section is missing.
+
+---
+
 ## License
 
-This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.
+This work is licensed under the Creative Commons Attribution 4.0 International License (see [LICENSE](LICENSE)). To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.
 
 ---
 
